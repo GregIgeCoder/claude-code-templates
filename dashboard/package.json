@@ -15,7 +15,7 @@
     "check:agents": "node scripts/check-agent-endpoints.mjs"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^12.6.13",
+    "@astrojs/cloudflare": "^15.0.0",
     "@astrojs/react": "^4.4.2",
     "@clerk/backend": "^3.0.1",
     "@clerk/clerk-react": "^5.60.1",
@@ -24,7 +24,7 @@
     "@tailwindcss/vite": "^4.2.2",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
-    "astro": "^5.17.2",
+    "astro": "^7.5.1",
     "gpt-tokenizer": "^3.4.0",
     "highlight.js": "11.11.1",
     "lowlight": "3.3.0",
@@ -37,6 +37,6 @@
   "devDependencies": {
     "@resvg/resvg-js": "^2.6.2",
     "geist": "^1.7.2",
-    "satori": "^0.47.1"
+    "satori": "^0.64.3"
   }
 }
